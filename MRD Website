@@ -1,0 +1,7 @@
+cd /Users/michaelsmacmini/.openclaw/workspace
+git init
+git add index.html about.html programs.html resources.html contact.html styles.css app.js assets
+git commit -m "Initial personal website"
+git branch -M main
+git remote add origin https://github.com/<your-username>/michael-website.git
+git push -u origin main
